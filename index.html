@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Consciência Negra — A Força que Construiu o Brasil</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(180deg, #fffaf0, #f5f5f5);
+        color: #111;
+    }
+
+    header {
+        background: url('https://upload.wikimedia.org/wikipedia/commons/7/70/Zumbi_dos_Palmares.jpg') center/cover no-repeat;
+        color: white;
+        text-align: center;
+        padding: 120px 20px;
+        position: relative;
+    }
+
+    header::after {
+        content: "";
+        position: absolute;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background: rgba(0,0,0,0.55);
+    }
+
+    header h1 {
+        position: relative;
+        font-size: 3rem;
+        z-index: 2;
+        color: #f5c518;
+    }
+
+    header p {
+        position: relative;
+        z-index: 2;
+        margin-top: 15px;
+        font-size: 1.2rem;
+    }
+
+    nav {
+        background: #111;
+        text-align: center;
+        padding: 15px 0;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+
+    nav a {
+        color: #f5c518;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: 600;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #fff;
+    }
+
+    section {
+        max-width: 1000px;
+        margin: 70px auto;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        padding: 40px;
+    }
+
+    h2 {
+        color: #222;
+        border-left: 6px solid #f5c518;
+        padding-left: 10px;
+        margin-bottom: 20px;
+        font-size: 1.8rem;
+    }
+
+    p {
+        font-size: 1.05rem;
+        line-height: 1.9;
+        margin-bottom: 20px;
+        text-align: justify;
+    }
+
+    .quote {
+        background: #f5c518;
+        color: #111;
+        font-style: italic;
+        padding: 20px;
+        border-radius: 10px;
+        text-align: center;
+        font-weight: bold;
+        box-shadow: 0 0 10px rgba(0,0,0,0.15);
+        margin: 40px 0;
+    }
+
+    .image {
+        width: 100%;
+        border-radius: 10px;
+        margin: 20px 0;
+        box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+
+    footer {
+        background: #111;
+        color: #f5c518;
+        text-align: center;
+        padding: 40px 20px;
+        margin-top: 60px;
+        font-size: 1rem;
+    }
+
+    footer span {
+        color: white;
+    }
+
+    .fade {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 1s;
+    }
+
+    .fade.visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Dia da Consciência Negra</h1>
+</header>
+
+<nav>
+    <a href="#heranca">Herança Africana</a>
+    <a href="#zumbi">Zumbi e os Quilombos</a>
+    <a href="#atual">O Racismo Hoje</a>
+    <a href="#acoes">O Que Fazer</a>
+    <a href="#final">Mensagem Final</a>
+</nav>
+
+<section id="heranca" class="fade">
+    <h2>Herança Africana</h2>
+    <p>O povo africano trouxe ao Brasil muito mais do que força de trabalho forçada. Trouxe alma, ritmo, fé e sabedoria. Cada batida do tambor, cada prato de feijoada, cada expressão popular guarda a marca de uma cultura que resistiu ao tempo e à opressão.</p>
+    <p>A herança africana é a base da identidade brasileira. Está no samba, no candomblé, no modo de falar e na própria noção de comunidade. Celebrar a Consciência Negra é reconhecer que sem o povo negro, o Brasil simplesmente não existiria como conhecemos hoje.</p>
+    <img src="herancaafricana.jpg" class="image">
+</section>
+
+<section id="zumbi" class="fade">
+    <h2>Zumbi dos Palmares e os Quilombos</h2>
+    <p>Zumbi dos Palmares nasceu livre, mas foi capturado ainda criança. Ao crescer, tornou-se símbolo da resistência contra a escravidão. Sob sua liderança, o Quilombo dos Palmares resistiu por quase cem anos, abrigando milhares de homens e mulheres que fugiram da escravidão.</p>
+    <p>Zumbi não lutou apenas pela liberdade física, mas pela dignidade humana. Sua morte em 20 de novembro de 1695 não foi o fim — foi o início da lembrança eterna de que o povo negro jamais se curvará diante da injustiça.</p>
+    <img src="zumbidospalmares.jpg" class="image">
+</section>
+
+<section id="atual" class="fade">
+    <h2>O Racismo Hoje</h2>
+    <p>O racismo não ficou no passado. Ele ainda se manifesta em olhares, oportunidades negadas e na ausência de representatividade. O Brasil aboliu a escravidão há mais de 130 anos, mas ainda não garantiu a verdadeira liberdade.</p>
+    <p>Reconhecer o racismo é o primeiro passo. Combater é o segundo. Ser antirracista é se recusar a aceitar piadas, comentários ou atitudes que diminuem alguém por causa da cor da pele.</p>
+    <div class="quote">"O silêncio diante do racismo é a forma mais perigosa de concordância."</div>
+</section>
+
+<section id="acoes" class="fade">
+    <h2>O que Cada Um Pode Fazer</h2>
+    <p>A luta contra o racismo não é apenas das vítimas — é de todos. E cada um pode agir de formas simples e poderosas:</p>
+    <ul>
+        <li>Aprender sobre a história e cultura afro-brasileira.</li>
+        <li>Valorizar artistas, escritores e líderes negros.</li>
+        <li>Denunciar atitudes racistas em escolas, redes e locais de trabalho.</li>
+        <li>Praticar empatia e escuta — entender antes de julgar.</li>
+    </ul>
+    <p>Ser consciente é agir. O silêncio mantém o preconceito vivo, mas a ação o destrói.</p>
+</section>
+
+<section id="final" class="fade">
+    <h2>Mensagem Final</h2>
+    <p>O Dia da Consciência Negra não é apenas uma data — é um lembrete. Um lembrete de que cada passo dado por quem veio antes abriu o caminho para que hoje possamos sonhar mais alto.</p>
+    <p>Respeitar, aprender e lutar por igualdade é o verdadeiro sentido da consciência negra. Que nunca falte orgulho, coragem e união.</p>
+    <div class="quote">“Enquanto houver racismo, a luta negra será necessária.”</div>
+</section>
+
+<script>
+    const fadeElements = document.querySelectorAll('.fade');
+    window.addEventListener('scroll', () => {
+        fadeElements.forEach(el => {
+            const rect = el.getBoundingClientRect();
+            if (rect.top < window.innerHeight - 100) {
+                el.classList.add('visible');
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
